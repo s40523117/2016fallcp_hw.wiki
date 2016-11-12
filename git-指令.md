@@ -1,0 +1,14 @@
+#常用指令碼
+cd=change directory 
+dir=directory 
+mk dir=make directory 
+git clone ...........................克隆倉儲資料 
+git branch..............................查詢目前分支 
+git branch...........................建立分支 
+git checkout ........................改成分支 
+git status..............................查看目前檔案情形 
+git config --global user.name "".....登入名稱 
+git config --global user.email ......登入信箱 
+git add -A..............................加入全部(-A =all) 
+git commit -m...........................提交訊息(-m =message) 
+git push ### ........................提交至###的分支(若### =origin 表原網頁)
