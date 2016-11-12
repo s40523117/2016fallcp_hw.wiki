@@ -1,4 +1,4 @@
-學習 for 迴圈用法
+#學習 for 迴圈用法
 
 for i in range(1,8,3):
 
