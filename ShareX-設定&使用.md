@@ -6,3 +6,5 @@
 Alt+Print Screen → 螢幕截圖 
 <br/>
 Shift+Print Screen → 開始/結束錄影
+#載點
+https://getsharex.com/
